@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/static/css/main.778eeed7.css",
+    "main.js": "/static/js/main.44ebb126.js",
+    "static/js/787.4b24f717.chunk.js": "/static/js/787.4b24f717.chunk.js",
+    "static/media/profile.jpg": "/static/media/profile.b6189e67e6426f64cfb0.jpg",
+    "static/media/Kouyenilogo.png": "/static/media/Kouyenilogo.d7e1a06200b89a33a5b2.png",
+    "static/media/sabancıDx.png": "/static/media/sabancıDx.9fc815b3105dff2ce906.png",
+    "index.html": "/index.html",
+    "main.778eeed7.css.map": "/static/css/main.778eeed7.css.map",
+    "main.44ebb126.js.map": "/static/js/main.44ebb126.js.map",
+    "787.4b24f717.chunk.js.map": "/static/js/787.4b24f717.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.778eeed7.css",
+    "static/js/main.44ebb126.js"
+  ]
+}
